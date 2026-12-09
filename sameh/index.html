@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sameh Hassan · MIRAS Real Estate</title>
-<meta name="description" content="Sameh Hassan, Sales Manager at MIRAS Real Estate, Doha, Qatar. Call, WhatsApp, email or save the contact.">
+<meta name="description" content="Sameh Hassan, Head of Sales at MIRAS Real Estate, Doha, Qatar. Call, WhatsApp, email or save the contact.">
 <meta name="theme-color" content="#0E2240">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Sameh Hassan · Sales Manager, MIRAS Real Estate">
+<meta property="og:title" content="Sameh Hassan · Head of Sales, MIRAS Real Estate">
 <meta property="og:description" content="Call, WhatsApp, email or save the contact.">
 <meta property="og:image" content="https://mirasrealestate.github.io/sameh/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -151,8 +151,8 @@ html[lang=ar] .foot .place{font-size:12px;letter-spacing:0}
     <div class="identity">
       <p class="name" lang="en" dir="ltr">SAMEH HASSAN</p>
       <p class="name-ar" lang="ar" dir="rtl">سامح حسن</p>
-      <p class="role" lang="en" dir="ltr" style="font-size:13.5px;letter-spacing:.02em">Sales Manager</p>
-      <p class="role-ar" lang="ar" dir="rtl">مدير المبيعات</p>
+      <p class="role" lang="en" dir="ltr" style="font-size:13.5px;letter-spacing:.02em">Head of Sales</p>
+      <p class="role-ar" lang="ar" dir="rtl">رئيس المبيعات</p>
     </div>
 
     <div class="rule" aria-hidden="true"></div>
@@ -167,7 +167,8 @@ html[lang=ar] .foot .place{font-size:12px;letter-spacing:0}
     <a class="cta reveal" style="--i:4" href="sameh-hassan.vcf"><i class="ph-light ph-user-plus"></i><span data-i18n="save">Save contact</span></a>
 
     <ul class="details">
-      <li class="reveal" style="--i:5"><a href="tel:+97451114777"><i class="ph-light ph-phone ic"></i><span class="txt"><small data-i18n="mobile">Mobile</small><span class="val"><bdi dir="ltr">+974 5111 4777</bdi></span></span><i class="ph-light ph-arrow-up-right go"></i></a></li>
+      <li class="reveal" style="--i:5"><a href="tel:+97451114777"><i class="ph-light ph-device-mobile ic"></i><span class="txt"><small data-i18n="mobile">Mobile</small><span class="val"><bdi dir="ltr">+974 5111 4777</bdi></span></span><i class="ph-light ph-arrow-up-right go"></i></a></li>
+      <li class="reveal" style="--i:5"><a href="tel:+97472177677"><i class="ph-light ph-phone ic"></i><span class="txt"><small data-i18n="landline">Landline</small><span class="val"><bdi dir="ltr">+974 7217 7677</bdi></span></span><i class="ph-light ph-arrow-up-right go"></i></a></li>
       <li class="reveal" style="--i:6"><a href="mailto:s.hassan@mirasrealestate.com"><i class="ph-light ph-envelope-simple ic"></i><span class="txt"><small data-i18n="emailLabel">Email</small><span class="val"><bdi dir="ltr">s.hassan@mirasrealestate.com</bdi></span></span><i class="ph-light ph-arrow-up-right go"></i></a></li>
       <li class="reveal" style="--i:7"><a href="https://www.mirasrealestate.com" target="_blank" rel="noopener"><i class="ph-light ph-globe-simple ic"></i><span class="txt"><small data-i18n="website">Website</small><span class="val"><bdi dir="ltr">www.mirasrealestate.com</bdi></span></span><i class="ph-light ph-arrow-up-right go"></i></a></li>
       <li class="reveal" style="--i:8"><a href="https://www.instagram.com/miras.real.estate/" target="_blank" rel="noopener"><i class="ph-light ph-instagram-logo ic"></i><span class="txt"><small data-i18n="instagram">Instagram</small><span class="val"><bdi dir="ltr">@miras.real.estate</bdi></span></span><i class="ph-light ph-arrow-up-right go"></i></a></li>
@@ -190,11 +191,11 @@ html[lang=ar] .foot .place{font-size:12px;letter-spacing:0}
 (function(){
   var T = {
     en:{call:"Call",whatsapp:"WhatsApp",email:"Email",directions:"Directions",save:"Save contact",
-        mobile:"Mobile",emailLabel:"Email",website:"Website",instagram:"Instagram",office:"Office",
+        mobile:"Mobile",landline:"Landline",emailLabel:"Email",website:"Website",instagram:"Instagram",office:"Office",
         address:"Burj Alfardan, 19th Floor, Office 1901, Doha, Qatar",share:"Share this card",
         place:"Doha · Qatar",copied:"Link copied"},
     ar:{call:"اتصال",whatsapp:"واتساب",email:"البريد",directions:"الاتجاهات",save:"حفظ جهة الاتصال",
-        mobile:"الجوال",emailLabel:"البريد الإلكتروني",website:"الموقع الإلكتروني",instagram:"إنستغرام",office:"المكتب",
+        mobile:"الجوال",landline:"الهاتف الأرضي",emailLabel:"البريد الإلكتروني",website:"الموقع الإلكتروني",instagram:"إنستغرام",office:"المكتب",
         address:"برج الفردان، الطابق 19، مكتب 1901، الدوحة، قطر",share:"مشاركة البطاقة",
         place:"الدوحة · قطر",copied:"تم نسخ الرابط"}
   };
@@ -219,7 +220,7 @@ html[lang=ar] .foot .place{font-size:12px;letter-spacing:0}
 
   document.getElementById("share").addEventListener("click", function(){
     var url = location.href.split("#")[0];
-    var data = { title:"Sameh Hassan · MIRAS Real Estate", text:"Sameh Hassan, Sales Manager · MIRAS Real Estate", url:url };
+    var data = { title:"Sameh Hassan · MIRAS Real Estate", text:"Sameh Hassan, Head of Sales · MIRAS Real Estate", url:url };
     if (navigator.share) { navigator.share(data).catch(function(){}); return; }
     if (navigator.clipboard) { navigator.clipboard.writeText(url).then(function(){ say(T[cur].copied); }, function(){ window.prompt("", url); }); }
     else { window.prompt("", url); }

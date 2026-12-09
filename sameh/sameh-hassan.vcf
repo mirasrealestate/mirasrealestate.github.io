@@ -3,8 +3,9 @@ VERSION:3.0
 N:Hassan;Sameh;;;
 FN:Sameh Hassan
 ORG:MIRAS Real Estate
-TITLE:Sales Manager
+TITLE:Head of Sales
 TEL;TYPE=CELL,VOICE,pref:+97451114777
+TEL;TYPE=WORK,VOICE:+97472177677
 EMAIL;TYPE=INTERNET,WORK:s.hassan@mirasrealestate.com
 URL;TYPE=WORK:https://www.mirasrealestate.com
 item1.URL:https://mirasrealestate.github.io/sameh/
@@ -13,7 +14,7 @@ item2.URL:https://www.instagram.com/miras.real.estate/
 item2.X-ABLabel:Instagram
 X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/miras.real.estate/
 ADR;TYPE=WORK:;Office 1901\, 19th Floor;Burj Alfardan;Doha;;;Qatar
-NOTE:سامح حسن — مدير المبيعات
+NOTE:سامح حسن — رئيس المبيعات
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQF
  BQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2w
  BDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwc
